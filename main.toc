@@ -1,0 +1,18 @@
+\contentsline {section}{引言}{1}{section*.1}%
+\contentsline {section}{\numberline {1}问题一}{1}{section.1}%
+\contentsline {subsection}{\numberline {1.1}问题重述}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}理论基础}{1}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}具体实现}{3}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}两组例子}{3}{subsection.1.4}%
+\contentsline {subsubsection}{\numberline {1.4.1}BJ-100}{3}{subsubsection.1.4.1}%
+\contentsline {subsubsection}{\numberline {1.4.2}BJ-120}{3}{subsubsection.1.4.2}%
+\contentsline {section}{\numberline {2}问题二}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}问题重述}{3}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}回答问题}{5}{subsection.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.1}最大功率容量}{5}{subsubsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.2}最小衰减}{5}{subsubsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.3}机械美观}{6}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}应用领域}{6}{subsection.2.4}%
+\contentsline {section}{参考文献}{8}{subsection.2.4}%
+\contentsline {section}{附录A：问题一源代码}{9}{section*.8}%
+\contentsline {section}{附录B：问题二源代码}{12}{section*.9}%
